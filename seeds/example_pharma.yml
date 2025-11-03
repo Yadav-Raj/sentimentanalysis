@@ -1,0 +1,11 @@
+industry: Pharmaceuticals
+days_back: 90
+sources:
+  - url: https://www.fda.gov/news-events/fda-newsroom/press-announcements
+    type: news
+  - url: https://www.bmj.com/
+    type: research
+  - url: https://www.statnews.com/category/pharma/
+    type: news
+  - url: https://old.reddit.com/r/pharma/
+    type: forum
