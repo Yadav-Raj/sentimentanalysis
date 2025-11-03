@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
+readability-lxml
+tldextract
+nltk
+vaderSentiment
+PyYAML
+jinja2
